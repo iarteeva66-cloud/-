@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Портфолио: услуги, кейсы, отзывы и контакты."
+    />
+    <title>Портфолио</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700&family=Playfair+Display:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#about">К содержимому</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="#about">Имя Фамилия</a>
+        <nav aria-label="Разделы сайта">
+          <ul class="nav-tabs" id="nav-tabs">
+            <li><a href="#about" data-section="about">О себе</a></li>
+            <li><a href="#services" data-section="services">Услуги</a></li>
+            <li><a href="#cases" data-section="cases">Кейсы</a></li>
+            <li><a href="#reviews" data-section="reviews">Отзывы</a></li>
+            <li><a href="#contacts" data-section="contacts">Контакты</a></li>
+            <li><a href="#request" data-section="request">Заявка</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section hero" id="about" aria-labelledby="about-title">
+        <div class="section-inner">
+          <p class="section-label">О себе</p>
+          <h1 id="about-title">Спокойный цифровой продукт без лишнего шума</h1>
+          <p class="lead">
+            Я помогаю брендам и командам собирать понятные интерфейсы, тексты и
+            визуальный ритм — с вниманием к деталям и человеческому темпу.
+          </p>
+          <p>
+            Работаю итерациями: сначала смысл и структура, затем оформление и
+            полировка. Важны ясность, доверие и ощущение «дышит», а не
+            перегруженный экран.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#request">Обсудить проект</a>
+            <a class="btn btn-ghost" href="#cases">Смотреть кейсы</a>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section alt-bg"
+        id="services"
+        aria-labelledby="services-title"
+      >
+        <div class="section-inner">
+          <p class="section-label">Услуги</p>
+          <h2 id="services-title">Чем могу быть полезен</h2>
+          <p>
+            Ниже — типовой набор; точный состав и сроки фиксируем после
+            короткого созвона.
+          </p>
+          <div class="services-grid" style="margin-top: 2.5rem">
+            <article class="card">
+              <div class="card-num">01</div>
+              <h3>Стратегия и структура</h3>
+              <p>
+                Сбор целей, сценариев и контента. Каркас одностраничника или
+                многостраничного сайта, чтобы дальше не переделывать фундамент.
+              </p>
+            </article>
+            <article class="card">
+              <div class="card-num">02</div>
+              <h3>Дизайн и вёрстка</h3>
+              <p>
+                Спокойная визуальная система, типографика, адаптив. Чистый
+                фронт без тяжёлых зависимостей — быстро открывается и легко
+                поддерживается.
+              </p>
+            </article>
+            <article class="card">
+              <div class="card-num">03</div>
+              <h3>Сопровождение</h3>
+              <p>
+                Мелкие правки, новые блоки, подключение форм и аналитики.
+                Можно раз в квартал или по запросу — как удобнее вашему ритму.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="cases" aria-labelledby="cases-title">
+        <div class="section-inner">
+          <p class="section-label">Кейсы</p>
+          <h2 id="cases-title">Недавние проекты</h2>
+          <p>Коротко о задаче, роли и результате — без маркетинговой пены.</p>
+          <div class="cases-list" style="margin-top: 2.5rem">
+            <article class="case-row">
+              <div>
+                <p class="case-meta">Студия · лендинг</p>
+                <h3>Ателье керамики</h3>
+              </div>
+              <div>
+                <p>
+                  Пересобрали первый экран и навигацию: курс записи стал
+                  заметнее, отказ от длинной прокрутки до кнопки снизился примерно
+                  на треть за первый месяц после запуска.
+                </p>
+              </div>
+            </article>
+            <article class="case-row">
+              <div>
+                <p class="case-meta">B2B · сайт услуг</p>
+                <h3>Логистический сервис</h3>
+              </div>
+              <div>
+                <p>
+                  Упростили формулировки и вынесли ключевые преимущества в три
+                  блока над сгибом страницы. Менеджеры стали чаще получать
+                  заявки с понятным комментарием к объёму груза.
+                </p>
+              </div>
+            </article>
+            <article class="case-row">
+              <div>
+                <p class="case-meta">Личный бренд</p>
+                <h3>Портфолио эксперта</h3>
+              </div>
+              <div>
+                <p>
+                  Одна страница с якорной навигацией, крупная типографика и
+                  тёплая палитра. Время на первичное знакомство с материалами
+                  сократилось за счёт чёткой иерархии разделов.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section alt-bg"
+        id="reviews"
+        aria-labelledby="reviews-title"
+      >
+        <div class="section-inner">
+          <p class="section-label">Отзывы</p>
+          <h2 id="reviews-title">Словами клиентов</h2>
+          <p>Замените тексты на реальные цитаты, когда будут готовы.</p>
+          <div class="reviews" style="margin-top: 2.5rem">
+            <blockquote class="review">
+              <q
+                >Очень ценим спокойный темп и то, что не навязывали лишнего.
+                Сайт выглядит дороже, чем вложили по бюджету.</q
+              >
+              <footer>
+                Анна М.
+                <span>руководитель студии</span>
+              </footer>
+            </blockquote>
+            <blockquote class="review">
+              <q
+                >Наконец-то форма заявки не пугает. Написали из полей то, что
+                нам реально нужно для расчёта.</q
+              >
+              <footer>
+                Дмитрий К.
+                <span>операционный директор</span>
+              </footer>
+            </blockquote>
+            <blockquote class="review">
+              <q
+                >Договорились о правках без созвонов на каждый пиксель — это для
+                нас огромная экономия нервов.</q
+              >
+              <footer>
+                Елена В.
+                <span>маркетинг, B2B</span>
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contacts" aria-labelledby="contacts-title">
+        <div class="section-inner grid-2">
+          <div>
+            <p class="section-label">Контакты</p>
+            <h2 id="contacts-title">Связь</h2>
+            <p>
+              Удобнее почта или мессенджер — выберите канал. Отвечаю в течение
+              одного–двух рабочих дней.
+            </p>
+          </div>
+          <div>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-label">Почта</span>
+                <a href="mailto:hello@example.com">hello@example.com</a>
+              </li>
+              <li>
+                <span class="contact-label">Телеграм</span>
+                <a href="https://t.me/username">@username</a>
+              </li>
+              <li>
+                <span class="contact-label">Телефон</span>
+                <a href="tel:+70000000000">+7 (000) 000-00-00</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section alt-bg"
+        id="request"
+        aria-labelledby="request-title"
+      >
+        <div class="section-inner grid-2">
+          <div>
+            <p class="section-label">Заявка</p>
+            <h2 id="request-title">Расскажите о задаче</h2>
+            <p>
+              Коротко опишите проект, сроки и что для вас критично. Можно
+              приложить ссылку на текущий сайт или референсы.
+            </p>
+          </div>
+          <div class="form-wrap">
+            <form id="request-form" novalidate>
+              <div class="form-group">
+                <label for="name">Имя</label>
+                <input
+                  id="name"
+                  name="name"
+                  type="text"
+                  autocomplete="name"
+                  required
+                  minlength="2"
+                />
+              </div>
+              <div class="form-group">
+                <label for="email">Почта</label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="message">Сообщение</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  required
+                  minlength="10"
+                ></textarea>
+              </div>
+              <button class="btn btn-primary" type="submit">Отправить</button>
+              <p class="form-hint">
+                Отправка сейчас демонстрационная. Для реальных писем подключите
+                сервис форм или свой бэкенд.
+              </p>
+              <p
+                class="form-success"
+                id="form-success"
+                role="status"
+                tabindex="-1"
+              >
+                Спасибо! Я получил сообщение и скоро отвечу.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        © <span id="year"></span> · Замените контакты и тексты на свои ·
+        <a href="#about">Наверх</a>
+      </p>
+    </footer>
+
+    <script src="main.js" defer></script>
+  </body>
+</html>
